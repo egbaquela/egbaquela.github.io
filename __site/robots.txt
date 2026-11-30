@@ -1,4 +1,0 @@
-Sitemap: https://www.egbaquela.com.ar/sitemap.xml
-
-User-agent: *
-Disallow:
